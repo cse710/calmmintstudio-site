@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGrad" cx="30%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#184239"/>
+      <stop offset="68%" stop-color="#0e2723"/>
+      <stop offset="100%" stop-color="#091b18"/>
+    </radialGradient>
+    <linearGradient id="mintGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8f2da"/>
+      <stop offset="55%" stop-color="#9fe4c8"/>
+      <stop offset="100%" stop-color="#6ac7aa"/>
+    </linearGradient>
+    <linearGradient id="leafAccent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ea88e"/>
+      <stop offset="100%" stop-color="#9fe4c8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <g transform="translate(256, 266)">
+    <path d="M -112 72 C -112 -52, -16 -144, 120 -136 C 128 0, 35 112, -112 72 Z" fill="url(#mintGrad)"/>
+    <path d="M -112 72 C -42 12, 28 -46, 98 -110" fill="none" stroke="#0e2723" stroke-width="14" stroke-linecap="round"/>
+    <path d="M -100 84 C -136 14, -112 -60, -58 -90 C -42 -20, -58 42, -100 84 Z" fill="url(#leafAccent)" opacity="0.88"/>
+    <circle cx="118" cy="52" r="19" fill="#e7f7f0"/>
+  </g>
+</svg>

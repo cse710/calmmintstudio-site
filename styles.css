@@ -111,8 +111,7 @@ table.prices th:last-child,table.prices td:last-child{width:1%;white-space:nowra
 .shop-banner .btn{margin-left:auto}
 .planner-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
 .planner-card{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-/* five cards: three on the first row, the last two centred */
-.planner-card:nth-child(4){grid-column:2 / span 2}
+/* six cards: three on each row */
 .planner-card .shot{display:block;background:var(--ink);line-height:0}
 .planner-card .shot img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
 .planner-card .pc-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -184,7 +183,7 @@ footer a:hover{color:#fff}
   nav .links a.nav-planners{display:inline}
   .product .pricebox{margin-left:0;text-align:left}
   .planner-grid{grid-template-columns:1fr 1fr}
-  .planner-card,.planner-card:nth-child(4){grid-column:auto}
+  .planner-card{grid-column:auto}
   .shop-banner .btn{margin-left:0}
   .guides-grid{grid-template-columns:1fr 1fr}
 }

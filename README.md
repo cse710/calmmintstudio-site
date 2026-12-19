@@ -22,12 +22,13 @@ assets/                 Product images: PNG (full size) + WebP (served version)
   planner-2027-reset       2027 New Year Reset Planner (printable)
   money-garden             Money Garden — Excel budget spreadsheet
   garden-notes             Garden Notes — GoodNotes notebook
+  work-garden              Work Garden — 2027 + undated GoodNotes planner
 ```
 
 ## Products
 
-- **Etsy (B2C)** — 5 digital listings sold through the Etsy shop <https://www.etsy.com/shop/CalmMintStudio>.
-- **Creem (B2B)** — 6 product links using Creem hosted checkout (`https://www.creem.io/payment/prod_…`).
+- **Etsy (B2C)** — 6 digital listings sold through the Etsy shop <https://www.etsy.com/shop/CalmMintStudio>.
+- **Creem (direct checkout)** — 6 B2B products plus 8 instant-download planners and guides, all using Creem hosted checkout (`https://www.creem.io/payment/prod_…`).
 
 No API keys, secrets, or server-side code live in this repository; all payment happens on the
 Etsy and Creem checkout pages.

@@ -6,16 +6,23 @@ Live: <https://calmmintstudio.com> — deployed on Netlify from this repository'
 ## Structure
 
 ```
-index.html              Landing page (product grid, checkout links, site copy)
+index.html              Landing page (product grid, checkout links, site copy) — English
+index-ko.html           Landing page — Korean
+planners.html           Planners & guides page — English
+planners-ko.html        Planners & guides page — Korean
 styles.css              All styles (single stylesheet, no build step)
-privacy.html            Privacy policy
-terms.html              Terms of service
-refund.html             Refund policy
+lang.js                 Keeps the section anchor when switching EN/KO
+privacy.html            Privacy policy (English)   · privacy-ko.html (Korean)
+terms.html              Terms of service (English) · terms-ko.html (Korean)
+refund.html             Refund policy (English)    · refund-ko.html (Korean)
 _redirects              Netlify redirect rules
 robots.txt, sitemap.xml SEO files
 favicon.svg             Site icon
 apple-touch-icon.png    iOS home-screen icon
 og-image.png            Social share image (Open Graph)
+```
+
+Every page carries an EN / KO switch in the header that links to the other-language version of the same page (index.html ↔ index-ko.html, planners.html ↔ planners-ko.html, terms.html ↔ terms-ko.html, privacy.html ↔ privacy-ko.html, refund.html ↔ refund-ko.html). Korean pages link only to Korean pages for site navigation.
 assets/                 Product images: PNG (full size) + WebP (served version)
   planner-2027-wealth      2027 Digital Wealth Planner (GoodNotes)
   planner-2027-digital     2027 Digital Planner (GoodNotes, undated)

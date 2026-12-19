@@ -1,9 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://calmmintstudio.com/</loc><lastmod>2026-12-18</lastmod><priority>1.0</priority></url>
-  <url><loc>https://calmmintstudio.com/planners.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://calmmintstudio.com/planners-ko.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://calmmintstudio.com/terms.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://calmmintstudio.com/privacy.html</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
-  <url><loc>https://calmmintstudio.com/refund.html</loc><lastmod>2026-12-18</lastmod><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://calmmintstudio.com/</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/index-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/index-ko.html</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/index-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/planners.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/planners.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/planners-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/planners.html"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/planners-ko.html</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/planners.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/planners-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/planners.html"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/terms.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/terms-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/terms.html"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/terms-ko.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/terms-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/terms.html"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/privacy.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/privacy-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/privacy.html"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/privacy-ko.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/privacy-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/privacy.html"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/refund.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/refund.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/refund-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/refund.html"/>
+  </url>
+  <url><loc>https://calmmintstudio.com/refund-ko.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calmmintstudio.com/refund.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://calmmintstudio.com/refund-ko.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calmmintstudio.com/refund.html"/>
+  </url>
 </urlset>

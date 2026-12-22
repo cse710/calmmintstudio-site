@@ -142,6 +142,7 @@ table.prices th:last-child,table.prices td:last-child{width:1%;white-space:nowra
 .shop-banner-kit .banner-facts strong{color:var(--ink);font-weight:800}
 .shop-banner-kit .banner-foot{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:4px}
 .shop-banner-kit .banner-price{margin:0;font-size:23px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1}
+.shop-banner-kit .banner-price-note{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:0;line-height:1.45}
 .shop-banner-kit .banner-actions{display:flex;gap:10px;flex-wrap:wrap;margin-left:0}
 .shop-banner-kit .banner-actions .btn{margin-left:0;white-space:nowrap;padding:12px 22px}
 .guides-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:820px}

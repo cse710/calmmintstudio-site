@@ -30,15 +30,13 @@
     <nav>
       <a class="brand" href="/index-ko.html"><span class="mark" aria-hidden="true"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><rect width="512" height="512" rx="112" fill="#9fe4c8"/><g transform="translate(256,266)"><path d="M -112 72 C -112 -52, -16 -144, 120 -136 C 128 0, 35 112, -112 72 Z" fill="#0e2723"/><path d="M -112 72 C -42 12, 28 -46, 98 -110" fill="none" stroke="#9fe4c8" stroke-width="22" stroke-linecap="round"/><circle cx="118" cy="52" r="22" fill="#0e2723"/></g></svg></span> CalmMintStudio</a>
       <div class="links">
-        <a href="/index-ko.html#products">B2B 제품</a>
-        <a href="/planners-ko.html" class="nav-planners" aria-current="page">플래너</a>
-        <a href="/guides-ko.html">가이드</a>
-        <a href="/index-ko.html#delivery">제공 방식</a>
-        <a href="/index-ko.html#pricing">요금</a>
+        <a href="/teams-ko.html" class="nav-main">팀용 도구</a>
+        <a href="/planners-ko.html" class="nav-main" aria-current="page">나를 위한</a>
+        <a href="/solo-ko.html" class="nav-main">1인 비즈니스</a>
         <a href="/index-ko.html#about">소개</a>
         <a href="/index-ko.html#contact">문의</a>
       </div>
-      <div class="lang-switch" role="navigation" aria-label="언어 선택"><a href="/planners.html" lang="en" hreflang="en">EN</a><a href="/planners-ko.html" lang="ko" hreflang="ko" aria-current="true" title="한국어">KO</a></div>
+      <div class="lang-switch" role="navigation" aria-label="언어 선택"><a href="/planners.html" lang="en" hreflang="en" title="English">EN</a><a href="/planners-ko.html" lang="ko" hreflang="ko" aria-current="true">KO</a></div>
     </nav>
   </div>
 </header>
@@ -47,12 +45,12 @@
 
 <section class="hero hero-planners">
   <div class="wrap inner">
-    <div class="eyebrow" style="color:var(--mint)">플래너 &amp; 프린터블 · 개인용</div>
+    <div class="eyebrow" style="color:var(--mint)">나를 위한 · 플래너 &amp; 키트</div>
     <h1>한 해를 <em>차분하게</em> 꾸려 갈 한 사람을 위한 플래너.</h1>
     <p class="lede">직장인·대학생용 하이퍼링크 굿노트 플래너, 목표를 이루면 픽셀 정원이 자라는 엑셀 가계부, 프로젝트 노트 10권, 그리고 인쇄용 리셋 키트가 담긴 2027 플래너까지 일곱 가지. 모두 결제 후 바로 내려받습니다.</p>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#shop">상품 일곱 가지 보기</a>
-      <a class="btn btn-ghost" href="/guides-ko.html">디지털 가이드 보기</a>
+      <a class="btn btn-ghost" href="/solo-ko.html">1인 비즈니스 도구</a>
       <a class="btn btn-ghost" href="https://www.etsy.com/shop/CalmMintStudio" target="_blank" rel="noopener">Etsy 상점 (영문) ↗</a>
     </div>
     <div class="chips">
@@ -69,10 +67,10 @@
   <div class="wrap">
     <div class="head">
       <div class="eyebrow">상품</div>
-      <h2>일곱 가지 플래너, 두 가지 시리즈.</h2>
+      <h2>플래너 일곱 가지와 가족 안전 키트.</h2>
       <p>한국어판은 크몽에서 원화로 판매합니다. 크몽 한국어판이 아직 없는 상품은 영문판(달러 결제)을 먼저 구매하실 수 있습니다.</p>
     </div>
-    <div class="filter-bar" role="group" aria-label="나에게 맞는 것"><span class="filter-label">나에게 맞는 것</span><button type="button" class="filter-btn" data-filter="all" aria-pressed="true">전체 7종</button><button type="button" class="filter-btn" data-filter="work" aria-pressed="false">직장인</button><button type="button" class="filter-btn" data-filter="student" aria-pressed="false">대학생</button><button type="button" class="filter-btn" data-filter="money" aria-pressed="false">돈 관리</button><button type="button" class="filter-btn" data-filter="notes" aria-pressed="false">노트</button><button type="button" class="filter-btn" data-filter="printable" aria-pressed="false">인쇄용</button></div>
+    <div class="filter-bar" role="group" aria-label="나에게 맞는 것"><span class="filter-label">나에게 맞는 것</span><button type="button" class="filter-btn" data-filter="all" aria-pressed="true">전체</button><button type="button" class="filter-btn" data-filter="work" aria-pressed="false">직장인</button><button type="button" class="filter-btn" data-filter="student" aria-pressed="false">대학생</button><button type="button" class="filter-btn" data-filter="money" aria-pressed="false">돈 관리</button><button type="button" class="filter-btn" data-filter="notes" aria-pressed="false">노트</button><button type="button" class="filter-btn" data-filter="printable" aria-pressed="false">인쇄용</button><button type="button" class="filter-btn" data-filter="family" aria-pressed="false">가족</button></div>
 
     <div class="series" id="garden-series">
       <div class="series-head"><h2 class="series-title">Garden 시리즈</h2><p>쓸수록 작은 정원이 자라는 플래너. 일, 학교, 돈, 노트까지.</p></div>
@@ -201,6 +199,28 @@
       </article>
       </div>
     </div>
+
+    <div class="series" id="family">
+      <div class="series-head"><h2 class="series-title">가족을 위해</h2><p>부모님과 함께 보는 큰 글씨 키트. 사기 위험 신호, 가족 안전 단어, 스마트폰 연습까지.</p></div>
+      <div class="series-grid series-grid-3">
+<article class="planner-card" data-for="family printable">
+        <div class="shot">
+          <picture>
+            <source srcset="assets/senior-safety-kit.webp" type="image/webp">
+            <img src="assets/senior-safety-kit.png" alt="시니어 기술·사기 예방 안전 키트 — 큰 글씨 지갑 카드, 트래커, 빠른 참고 카드" width="1000" height="800" loading="lazy">
+          </picture>
+        </div>
+        <div class="pc-body">
+          <span class="product-tag pc-tag">PDF · 큰 글씨 · 4쪽</span>
+          <h3>시니어 기술·사기 예방 안전 키트 (큰 글씨)</h3>
+          <p class="pc-price">$9.90 <span class="pc-price-sub">영문판</span></p>
+          <p class="pc-spec">집에서 인쇄해 부모님과 함께 보는 큰 글씨 4쪽. 잘라 쓰는 지갑 카드 4장(사기 당했을 때 연락할 곳, 가족 안전 단어, 사기 위험 신호 5가지, AI에 절대 알려주면 안 되는 것), 30일 스마트폰·AI 연습 트래커, 글씨 키우기부터 사기 당한 뒤 30분까지 8장의 빠른 참고 카드. 12~13pt 큰 글씨 서체로, 안내된 전화번호는 미국 기준이며 직접 써 넣는 칸이 있습니다. 파일은 영문 PDF입니다.</p>
+          <a class="btn btn-dark pc-btn" href="https://www.creem.io/payment/prod_VtcqwH6zCAfmTiJVtlH9q" target="_blank" rel="noopener">영문판 구매 — $9.90</a>
+          <p class="pc-alt">Creem 결제 후 바로 PDF 다운로드</p>
+        </div>
+      </article>
+      </div>
+    </div>
     <p class="filter-empty" hidden>해당하는 상품이 없습니다.</p>
 
     <div class="tax-note" id="tax">
@@ -209,10 +229,10 @@
 
     <div class="shop-banner guides-teaser">
       <div>
-        <h3>가이드를 찾으시나요?</h3>
-        <p class="small">정부지원사업 사업계획서 KIT, AI 프롬프트 팩, 시니어 사기 예방 키트는 가이드 페이지로 옮겼습니다.</p>
+        <h3>1인 비즈니스를 하고 계신가요?</h3>
+        <p class="small">정부지원사업 사업계획서 KIT와 AI 프롬프트 팩은 1인 비즈니스 도구 페이지에 있습니다.</p>
       </div>
-      <a class="btn btn-outline" href="/guides-ko.html">가이드 보기 →</a>
+      <a class="btn btn-outline" href="/solo-ko.html">1인 비즈니스 도구 →</a>
     </div>
   </div>
 </section>
@@ -251,7 +271,7 @@
         <p><a href="mailto:cse710@gmail.com">cse710@gmail.com</a>으로 보내 주세요. 서울에서 직접 답장드리며, 보통 영업일 하루 안에 답합니다.</p>
       </div>
     </div>
-    <p class="bridge" style="margin-top:28px">기업용 도구를 찾으시나요? <a href="/index-ko.html#products">AEO Studio와 SECQ Studio는 메인 페이지에 있습니다</a>.</p>
+    <p class="bridge" style="margin-top:28px">기업용 도구를 찾으시나요? <a href="/teams-ko.html">AEO Studio와 SECQ Studio는 메인 페이지에 있습니다</a>.</p>
   </div>
 </section>
 
@@ -262,17 +282,15 @@
     <div class="foot-grid">
       <div>
         <a class="brand" href="/index-ko.html" style="color:#fff"><span class="mark" aria-hidden="true"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><rect width="512" height="512" rx="112" fill="#9fe4c8"/><g transform="translate(256,266)"><path d="M -112 72 C -112 -52, -16 -144, 120 -136 C 128 0, 35 112, -112 72 Z" fill="#0e2723"/><path d="M -112 72 C -42 12, 28 -46, 98 -110" fill="none" stroke="#9fe4c8" stroke-width="22" stroke-linecap="round"/><circle cx="118" cy="52" r="22" fill="#0e2723"/></g></svg></span> CalmMintStudio</a>
-        <p class="small" style="margin-top:14px;max-width:36ch">서울의 1인 스튜디오. 팀을 위한 AEO Studio·SECQ Studio, 개인을 위한 디지털·인쇄용 플래너를 만듭니다.</p>
+        <p class="small" style="margin-top:14px;max-width:36ch">서울의 1인 스튜디오. 팀, 개인, 1인 비즈니스를 위한 차분하고 정확한 디지털 도구를 만듭니다.</p>
       </div>
       <div>
         <h4>제품</h4>
-        <a href="/index-ko.html#products">AEO Studio</a>
-        <a href="/index-ko.html#products">SECQ Studio</a>
-        <a href="/planners-ko.html">플래너 &amp; 프린터블</a>
-        <a href="/guides-ko.html">디지털 가이드 · 프롬프트 키트</a>
+        <a href="/teams-ko.html">팀용 도구 · AEO·SECQ Studio</a>
+        <a href="/planners-ko.html">나를 위한 · 플래너·키트</a>
+        <a href="/solo-ko.html">1인 비즈니스 도구</a>
+        <a href="/teams-ko.html#pricing">B2B 요금</a>
         <a href="https://www.etsy.com/shop/CalmMintStudio" target="_blank" rel="noopener">Etsy 상점 ↗</a>
-        <a href="/index-ko.html#pricing">요금</a>
-        <a href="/index-ko.html#delivery">제공 방식</a>
       </div>
       <div>
         <h4>회사 &amp; 약관</h4>

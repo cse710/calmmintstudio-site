@@ -3,7 +3,7 @@
 (function () {
   if (window.location.hash === '#guides') {
     var ko = document.documentElement.lang === 'ko';
-    window.location.replace(ko ? '/guides-ko.html' : '/guides.html');
+    window.location.replace(ko ? '/solo-ko.html' : '/solo.html');
     return;
   }
   var buttons = document.querySelectorAll('.filter-btn');

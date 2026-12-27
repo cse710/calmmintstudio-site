@@ -48,4 +48,4 @@ Pushing to `main` triggers Netlify's continuous deployment automatically.
 
 ## Contact
 
-cse710@gmail.com
+hello@calmmintstudio.com

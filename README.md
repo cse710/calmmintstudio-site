@@ -10,6 +10,7 @@ index.html              Landing page (product grid, checkout links, site copy) �
 index-ko.html           Landing page — Korean
 planners.html           Planners & guides page — English
 planners-ko.html        Planners & guides page — Korean
+senior-ko.html          Large-print senior series (시니어 · 큰 글씨 정복 노트) — Korean, Kmong only
 styles.css              All styles (single stylesheet, no build step)
 lang.js                 Keeps the section anchor when switching EN/KO
 privacy.html            Privacy policy (English)   · privacy-ko.html (Korean)

@@ -10,7 +10,7 @@
     var a = links[i];
     if (a.getAttribute('aria-current') === 'true') continue;
     var href = a.getAttribute('href');
-    if (!href || href.charAt(0) === '#' || /^https?:/i.test(href)) continue;
+    if (!href || href.charAt(0) === '#' || href.indexOf('#') > -1 || /^https?:/i.test(href)) continue;
     a.setAttribute('href', href.split('#')[0] + hash);
   }
 })();
